@@ -1,49 +1,95 @@
 # Loan EMI Calculator
 
-A responsive loan EMI calculator built using React.
+A responsive React-based Loan EMI Calculator that helps users calculate their monthly loan EMI, total interest payable, and total repayment amount based on the loan amount, interest rate, and loan tenure.
 
-## Features
+## 🚀 Live Demo
 
-- Loan amount input
-- Annual interest rate input
-- Loan tenure input
+**[Click here to use the Loan EMI Calculator](https://loan-emi-calculator-beta.vercel.app)**
+
+## 💻 GitHub Repository
+
+[View the source code on GitHub](https://github.com/ruchitalbhoge/loan-emi-calculator)
+
+## ✨ Features
+
+- Enter loan amount
+- Enter annual interest rate
+- Enter loan tenure in years
+- Calculate monthly EMI
+- Calculate total interest payable
+- Calculate total repayment amount
 - Input validation
-- Monthly EMI calculation
-- Total interest calculation
-- Total repayment calculation
-- Supports zero-interest loans
-- Responsive design
+- Responsive user interface
 
-## Tech Stack
+## 🛠️ Technologies Used
 
-- React
+- React.js
 - JavaScript
-- CSS
+- HTML5
+- CSS3
 - Vite
 
-## How to Run
+## 📐 EMI Formula
 
-1. Install Node.js.
-2. Clone or download this repository.
-3. Open the project folder in VS Code.
-4. Run:
+The Equated Monthly Installment (EMI) is calculated using the following formula:
 
-   npm install
-
-5. Start the development server:
-
-   npm run dev
-
-6. Open the localhost URL provided by Vite.
-
-## EMI Formula
-
-EMI = P × r × (1 + r)^n / ((1 + r)^n - 1)
+**EMI = P × r × (1 + r)ⁿ / ((1 + r)ⁿ − 1)**
 
 Where:
 
-- P = Principal loan amount
-- r = Monthly interest rate
-- n = Number of monthly payments
+- **P** = Loan principal amount
+- **r** = Monthly interest rate
+- **n** = Total number of monthly installments
 
-For zero interest, EMI = Principal / Number of months.
+## 📦 How to Run the Project Locally
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/ruchitalbhoge/loan-emi-calculator.git
+   ```
+
+2. Navigate to the project directory:
+
+   ```bash
+   cd loan-emi-calculator
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+5. Open the local URL provided by Vite in your browser.
+
+## 📂 Project Structure
+
+```text
+loan-emi-calculator/
+├── index.html
+├── package.json
+├── package-lock.json
+├── README.md
+└── src/
+    ├── main.jsx
+    └── style.css
+```
+
+## 🌐 Deployment
+
+This project is deployed using **Vercel**.
+
+## 👩‍💻 Author
+
+**Ruchi Talbhoge**
+
+---
+
+Thank you for checking out my Loan EMI Calculator project!
